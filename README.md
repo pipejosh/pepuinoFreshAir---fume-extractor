@@ -2,16 +2,19 @@
 # Introducing the pepuino fresh air
 
 
-Tired of inhailing sodering fumes, well no more, meet th PepuinoFreshAir, a compact fume extractor, powered by a 12v fan, and a n activate carbon filtered, designed so u dont die because of too much inhaled sodered (its wirelessssss btw)
+Tired of inhailing sodering fumes, well no more, meet th PepuinoFreshAir, a compact fume extractor, powered by a 12v fan, and an activate carbon filtered, designed so u dont die because of too much inhaled sodered (its wirelessssss btw)
 
 ## Images!
 
 ## Schematic diagram
 ![render1](IMG/schematic.png) 
 ## Render 
-![render1](IMG/render.png) 
-![render1](IMG/render2.png) 
-![render1](IMG/render3.png) 
+![render](IMG/render.png) 
+![render2](IMG/render2.png) 
+
+## Case 
+
+![case](IMG/case.png) 
 
 ## BOM
 
